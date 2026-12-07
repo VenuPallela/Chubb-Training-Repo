@@ -1,0 +1,72 @@
+
+CREATE TABLE Employees
+(
+    EmployeeID INT PRIMARY KEY IDENTITY(1,1),
+    EmployeeName VARCHAR(100) NOT NULL,
+    Department VARCHAR(50),
+    Salary DECIMAL(10,2),
+    City VARCHAR(50),
+    JoiningDate DATE
+);
+
+INSERT INTO Employees
+(EmployeeName, Department, Salary, City, JoiningDate)
+VALUES
+('Rahul Sharma', 'IT', 77000.00, 'Hyderabad', '2024-01-15');
+
+INSERT INTO Employees
+(EmployeeName, Department, Salary, City, JoiningDate)
+VALUES
+('Priya Reddy', 'HR', 45000, 'Bangalore', '2023-06-10'),
+('Arjun Kumar', 'IT', 85000, 'Hyderabad', '2022-03-12'),
+('Sneha Patel', 'Finance', 55000, 'Mumbai', '2024-02-20'),
+('Vikram Singh', 'Sales', 40000, 'Delhi', '2025-01-10'),
+('Neha Gupta', 'IT', 75000, 'Bangalore', '2023-07-15'),
+('Amit Verma', 'Finance', 60000, 'Mumbai', '2022-11-25'),
+('Sara Ahmed', 'HR', 48000, 'Hyderabad', '2024-08-12'),
+('Rohit Das', 'Sales', 52000, 'Delhi', '2023-09-18'),
+('Anjali Rao', 'IT', 95000, 'Hyderabad', '2021-05-22');
+
+
+
+select * from Employees
+where Salary>60000;
+
+select * from Employees
+where Department='IT'
+and City='hyderabad';
+
+update Employees
+set Salary=70000
+where EmployeeID=1;
+
+
+update Employees
+set Salary=50000,
+city = 'Hyderabad'
+where EmployeeID=2;
+
+
+update Employees
+set salary=salary*1.10
+where department='IT';
+
+
+delete from Employees
+where EmployeeID=5;
+
+delete from Employees
+where city='Delhi';
+
+select * from Employees 
+where Department='Finance';
+
+select * from Employees
+where Salary>50000;
+
+select * from Employees
+where Department='IT'
+and City='Bangalore';
+
+
+
