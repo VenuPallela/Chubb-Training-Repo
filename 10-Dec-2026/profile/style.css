@@ -1,0 +1,294 @@
+
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* 2. Body Styling */
+body {
+    background-color: #f4f7fb;
+    color: #4441de;
+    line-height: 1.7;
+}
+
+/* 3. Header */
+header {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #65cde1;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* 4. Navigation */
+nav {
+    background-color: #172b46;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* 5. Horizontal Line */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* 6. Sections */
+section {
+    background-color: white;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 7. Headings */
+section h2 {
+    color: #172b46;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #00bcd4;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+section h3 {
+    color: #0077b6;
+    margin: 20px 0 10px;
+}
+
+/* 8. Profile Image */
+#about img {
+    display: block;
+    border-radius: 50%;
+    border: 5px solid #00bcd4;
+    margin: 20px auto;
+    object-fit: cover;
+}
+
+/* 9. Paragraphs */
+p {
+    margin-bottom: 12px;
+}
+
+/* 10. Lists */
+ul, ol {
+    margin-left: 35px;
+    margin-bottom: 20px;
+}
+
+li {
+    padding: 4px;
+}
+
+/* 11. Description List */
+dl {
+    margin: 15px 0;
+}
+
+dt {
+    font-weight: bold;
+    color: #0077b6;
+}
+
+dd {
+    margin: 0 0 12px 20px;
+}
+
+/* 12. Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background-color: #172b46;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #edf4fa;
+}
+
+/* 13. Articles and Details */
+article {
+    background-color: #f8fafc;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 5px solid #00bcd4;
+    border-radius: 8px;
+}
+
+blockquote {
+    background-color: #e8f8fc;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #00bcd4;
+    font-style: italic;
+}
+
+details {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #eaf4ff;
+    border-radius: 6px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 14. Code and Preformatted Text */
+pre {
+    background-color: #172b46;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+/* 15. Progress and Meter */
+progress, meter {
+    width: 200px;
+    height: 20px;
+}
+
+/* 16. Contact Form */
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    margin-top: 5px;
+    max-width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #00bcd4;
+    border-color: #00bcd4;
+}
+
+textarea {
+    width: 100%;
+    max-width: 450px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 8px;
+}
+
+/* 17. Buttons */
+button {
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #023e8a;
+}
+
+/* 18. Links */
+a {
+    transition: 0.3s;
+}
+
+section a {
+    color: #0077b6;
+}
+
+/* 19. Footer */
+footer {
+    background-color: #141e30;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 20. Responsive Design */
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}

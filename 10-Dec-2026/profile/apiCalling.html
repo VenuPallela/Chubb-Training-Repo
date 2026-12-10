@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Shopping Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: #f1f5f9;
+        }
+
+        h1 {
+            color: #1e3a8a;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        
+
+        #productContainer {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .product-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        } 
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <button onclick="loadProducts()">Load Products</button>
+
+    <p id="status"></p>
+
+    <div id="productContainer"></div>
+
+    <script>
+
+        async function loadProducts() {
+
+            try {
+
+                document.getElementById("status")
+                    .textContent = "Loading products...";
+
+                // Call the REST API
+                const response = await fetch(
+                    "https://dummyjson.com/products?limit=12"
+                );
+
+                if (!response.ok) {
+                    throw new Error("API request failed");
+                }
+
+                // Convert response into JavaScript objects
+                const data = await response.json();
+                const products=data.products;
+
+                console.log(products);
+
+
+                
+
+                // Loop through the users
+                const container = document.getElementById("productContainer");
+
+                container.innerHTML = "";
+
+                products.forEach(product => {
+
+                    const card = document.createElement("div");
+                    card.className = "product-card";
+
+                    const image = document.createElement("img");
+                    image.src = product.thumbnail;
+
+                    const name = document.createElement("h3");
+                    name.textContent = product.title;
+
+                    const category = document.createElement("p");
+                    category.textContent = product.category;
+
+                    const price = document.createElement("p");
+                    price.className = "price";
+                    price.textContent = "$" + product.price;
+
+                    const rating = document.createElement("p");
+                    rating.textContent = "Rating: " + product.rating + "/5";
+
+                    const stock = document.createElement("p");
+                    stock.textContent = "Stock: " + product.stock;
+
+                    card.appendChild(image);
+                    card.appendChild(name);
+                    card.appendChild(category);
+                    card.appendChild(price);
+                    card.appendChild(rating);
+                    card.appendChild(stock);
+
+                    container.appendChild(card);
+
+                });
+
+            document.getElementById("status")
+                .textContent = products.length + " products loaded";
+
+        } catch (error) {
+
+            document.getElementById("status")
+                .textContent = error.message;
+
+        }
+     }
+
+    </script>
+
+</body>
+</html>
