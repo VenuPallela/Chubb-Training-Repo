@@ -1,7 +1,7 @@
 
 <div class="payment-container">
 
-  <!-- Order Success -->
+  <!-- ORDER SUCCESS SECTION -->
   <div class="success-container" *ngIf="orderPlaced">
 
     <div class="success-icon">✓</div>
@@ -13,87 +13,116 @@
     <h3>Order Number: {{ orderNumber }}</h3>
 
     <h2>
-        Order Total:
-        {{ orderTotal | currency:'INR':'symbol':'1.0-0' }}
+      Order Total:
+      {{ orderTotal | currency:'INR':'symbol':'1.0-0' }}
     </h2>
+
+    <hr>
 
     <h3>Ordered Products</h3>
 
     <div class="ordered-item" *ngFor="let item of orderItems">
 
-      <img [src]="item.product.image" [alt]="item.product.name">
+      <img
+        [src]="item.product.image"
+        [alt]="item.product.name"
+      >
 
-      <div>
+      <div class="ordered-item-details">
+
         <h4>{{ item.product.name }}</h4>
+
+        <p>Brand: {{ item.product.brand }}</p>
+
         <p>Quantity: {{ item.quantity }}</p>
+
         <p>
+          Price:
           {{ item.product.price * item.quantity
              | currency:'INR':'symbol':'1.0-0' }}
         </p>
+
       </div>
 
     </div>
 
-    <button routerLink="/products" class="continue-btn">
+    <button
+      routerLink="/products"
+      class="continue-btn">
+
       Continue Shopping
+
     </button>
 
   </div>
 
-  <!-- Payment Page -->
+
+  <!-- CHECKOUT SECTION -->
   <div *ngIf="!orderPlaced && cartItems.length > 0">
 
     <h1>Checkout</h1>
 
     <div class="payment-layout">
 
-      <!-- Payment Methods -->
+      <!-- LEFT SIDE: PAYMENT METHODS -->
       <div class="payment-left">
 
         <h2>Select Payment Method</h2>
 
+        <!-- UPI -->
         <div class="payment-option">
 
           <label>
+
             <input
               type="radio"
               name="payment"
               [checked]="paymentMethod === 'UPI'"
-              (change)="paymentMethod = 'UPI'">
+              (change)="paymentMethod = 'UPI'"
+            >
 
             UPI
+
           </label>
 
           <p>Mock UPI payment</p>
 
         </div>
 
+        <!-- CARD -->
         <div class="payment-option">
 
           <label>
+
             <input
               type="radio"
               name="payment"
               [checked]="paymentMethod === 'Card'"
-              (change)="paymentMethod = 'Card'">
+              (change)="paymentMethod = 'Card'"
+            >
 
             Credit / Debit Card
+
           </label>
 
           <p>Mock card payment</p>
 
         </div>
 
+        <!-- CASH ON DELIVERY -->
         <div class="payment-option">
 
           <label>
+
             <input
               type="radio"
               name="payment"
               [checked]="paymentMethod === 'COD'"
-              (change)="paymentMethod = 'COD'">
+              (change)="paymentMethod = 'COD'"
+            >
 
             Cash on Delivery
+
           </label>
 
           <p>Pay when your order is delivered.</p>
@@ -102,14 +131,19 @@
 
       </div>
 
-      <!-- Order Summary -->
+
+      <!-- RIGHT SIDE: ORDER SUMMARY -->
       <div class="payment-summary">
 
         <h2>Order Summary</h2>
 
+        <!-- PRODUCTS -->
         <div class="summary-products">
 
-          <div class="summary-item" *ngFor="let item of cartItems">
+          <div
+            class="summary-item"
+            *ngFor="let item of cartItems"
+          >
 
             <span>
               {{ item.product.name }} × {{ item.quantity }}
@@ -126,38 +160,52 @@
 
         <hr>
 
+        <!-- ITEMS TOTAL -->
         <div class="summary-row">
+
           <span>Items Total</span>
+
           <span>
             {{ getSubtotal()
                | currency:'INR':'symbol':'1.0-0' }}
           </span>
+
         </div>
 
+        <!-- DELIVERY -->
         <div class="summary-row">
+
           <span>Delivery</span>
+
           <strong class="free">FREE</strong>
+
         </div>
 
         <hr>
 
+        <!-- GRAND TOTAL -->
         <div class="total-row">
+
           <strong>Order Total</strong>
 
           <strong>
             {{ getSubtotal()
                | currency:'INR':'symbol':'1.0-0' }}
           </strong>
+
         </div>
 
+        <!-- SELECTED PAYMENT METHOD -->
         <p class="selected-method">
           Payment Method: {{ paymentMethod }}
         </p>
 
+        <!-- PLACE ORDER BUTTON -->
         <button
           type="button"
           class="place-order-btn"
-          (click)="placeOrder()">
+          (click)="placeOrder()"
+        >
 
           Place Your Order
 

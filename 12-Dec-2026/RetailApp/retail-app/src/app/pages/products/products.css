@@ -77,3 +77,19 @@
 .out-of-stock {
   color: red;
 }
+
+.add-to-cart-btn {
+  background-color: #ffd814;
+  color: black;
+  border: 1px solid #fcd200;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #f7ca00;
+}

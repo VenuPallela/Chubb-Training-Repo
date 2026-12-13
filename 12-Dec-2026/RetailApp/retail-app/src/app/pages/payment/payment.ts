@@ -1,7 +1,8 @@
 
-import { Component } from '@angular/core';
+import { Component, OnDestroy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
+import { Subscription } from 'rxjs';
 
 import { Cart, CartItem } from '../../core/services/cart';
 
@@ -12,7 +13,7 @@ import { Cart, CartItem } from '../../core/services/cart';
   templateUrl: './payment.html',
   styleUrl: './payment.css'
 })
-export class Payment {
+export class Payment implements OnDestroy {
 
   cartItems: CartItem[] = [];
 
@@ -24,25 +25,34 @@ export class Payment {
   orderItems: CartItem[] = [];
   orderTotal = 0;
 
+  private cartSubscription: Subscription;
+
   constructor(
     private cartService: Cart,
     private router: Router
   ) {
-    this.cartService.cartItems$.subscribe(items => {
+
+    this.cartSubscription = this.cartService.cartItems$.subscribe(items => {
+
       this.cartItems = items;
 
+      // Redirect only if no order has been placed
       if (items.length === 0 && !this.orderPlaced) {
         this.router.navigate(['/cart']);
       }
+
     });
+
   }
 
   getSubtotal(): number {
+
     return this.cartItems.reduce(
       (total, item) =>
         total + item.product.price * item.quantity,
       0
     );
+
   }
 
   placeOrder(): void {
@@ -51,7 +61,7 @@ export class Payment {
       return;
     }
 
-    // Save order details before clearing the cart
+    // Store order details
     this.orderItems = this.cartItems.map(item => ({
       ...item
     }));
@@ -60,12 +70,21 @@ export class Payment {
 
     this.orderNumber = 'RZ' + Date.now();
 
-    // Show success message
+    // Display success screen
     this.orderPlaced = true;
 
-    // Clear the cart
+    // Clear cart after placing order
     this.cartService.clearCart();
 
+    console.log('Order placed successfully!');
+    console.log('Order Number:', this.orderNumber);
+    console.log('Order Items:', this.orderItems);
+    console.log('Order Total:', this.orderTotal);
+
+  }
+
+  ngOnDestroy(): void {
+    this.cartSubscription.unsubscribe();
   }
 
 }

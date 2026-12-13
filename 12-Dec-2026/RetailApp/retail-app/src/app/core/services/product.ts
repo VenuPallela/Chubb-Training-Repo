@@ -262,7 +262,23 @@ products: Product[] = [
     delivery: 'FREE delivery tomorrow',
     badge: 'Popular',
     inStock: true
-  }
+  },
+  {
+  id: 16,
+  name: 'Apple iPad Air',
+  brand: 'Apple',
+  category: 'Tablets',
+  price: 54999,
+  originalPrice: 64999,
+  discount: 15,
+  rating: 4.6,
+  reviews: 950,
+  image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtgnGUsnU918r9cJn6SuZz3CyBh9ZmuhxQV_ZULFWiYQ&s',
+  description: 'Apple iPad Air with powerful performance',
+  delivery: 'FREE delivery in 2 days',
+  badge: 'Best Seller',
+  inStock: true
+}
 
 ];
 

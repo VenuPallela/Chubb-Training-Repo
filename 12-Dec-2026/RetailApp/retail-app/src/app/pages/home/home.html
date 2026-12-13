@@ -9,38 +9,59 @@
 
 </section>
 
+
 <section class="products-section">
 
-  <h2>Explore Our Products</h2>
+  <h2>Explore more Products</h2>
 
   <div class="product-grid">
 
-    @for (product of products; track product.id) {
+    @for (group of exploreProductGroups; track $index) {
 
-      <div class="product-card">
+      <div class="group-card">
 
-        <img [src]="product.image" [alt]="product.name">
+        <div class="group-products">
 
-        <h3>{{ product.name }}</h3>
+          @for (product of group; track product.id) {
 
-        <p>{{ product.brand }}</p>
+            <div class="product-card">
 
-        <p>⭐ {{ product.rating }} ({{ product.reviews }} reviews)</p>
+              <img
+                [src]="product.image"
+                [alt]="product.name"
+                [routerLink]="['/products', product.id]"
+              >
 
-        <h3>₹{{ product.price }}</h3>
+              <h4 [routerLink]="['/products', product.id]">
+                {{ product.name }}
+              </h4>
 
-        <p class="discount">{{ product.discount }}% off</p>
+              <p>{{ product.brand }}</p>
 
-        <p>{{ product.delivery }}</p>
+              <p>⭐ {{ product.rating }} ({{ product.reviews }})</p>
 
-        <button
-  type="button"
-  (click)="addToCart(product)"
-  [disabled]="!product.inStock">
+              <h4>₹{{ product.price }}</h4>
 
-  {{ product.inStock ? 'Add to Cart' : 'Out of Stock' }}
+              <p class="discount">{{ product.discount }}% off</p>
 
-</button>
+              <p>{{ product.delivery }}</p>
+
+              <button
+                type="button"
+                (click)="addToCart(product)"
+                [disabled]="!product.inStock">
+
+                {{ product.inStock ? 'Add to Cart' : 'Out of Stock' }}
+
+              </button>
+
+            </div>
+
+          }
+
+        </div>
+
+        <a routerLink="/products" class="see-more">See more</a>
 
       </div>
 

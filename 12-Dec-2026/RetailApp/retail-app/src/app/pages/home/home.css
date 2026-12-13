@@ -1,12 +1,14 @@
+
 :host {
   display: block;
-  background: #f3f4f6;
+  background: #e3e6e6;
   min-height: 100vh;
 }
 
-.deals-section,
-.products-section {
+/* Today's Deals */
+.deals-section {
   padding: 25px 30px;
+  background: #fff;
 }
 
 h2 {
@@ -14,49 +16,128 @@ h2 {
   margin-bottom: 20px;
 }
 
+/* Explore Products */
 .products-section {
+  padding: 25px 30px;
   margin-top: 20px;
 }
 
+.products-section > h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Main cards - 4 cards in one row */
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
+  align-items: start;
+}
+
+/* One main card containing 4 products */
+.group-card {
+  background: white;
+  padding: 18px;
+  border-radius: 5px;
+  min-width: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.group-card > h3 {
+  font-size: 20px;
+  margin: 0 0 18px;
+  color: #111;
+}
+
+/* Four products inside one main card */
+.group-products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 12px;
 }
 
 .product-card {
-  background: white;
-  padding: 18px;
-  border: 1px solid #ddd;
-  border-radius: 10px;
+  min-width: 0;
+  background: #fff;
+  padding: 5px;
+  border: none;
+  border-radius: 0;
 }
 
 .product-card img {
   width: 100%;
-  height: 190px;
+  height: 120px;
   object-fit: contain;
+  cursor: pointer;
+}
+
+.product-card h4 {
+  font-size: 13px;
+  margin: 8px 0;
+  color: #111;
+  cursor: pointer;
+}
+
+.product-card h4:hover {
+  color: #c45500;
+}
+
+.product-card p {
+  font-size: 12px;
+  margin: 5px 0;
+  color: #333;
+}
+
+.product-card .discount {
+  color: #b12704;
+  font-weight: 600;
 }
 
 .product-card button {
   width: 100%;
-  padding: 12px;
+  padding: 8px 5px;
   background: #ffd814;
-  border: none;
+  border: 1px solid #fcd200;
   border-radius: 20px;
   cursor: pointer;
+  font-size: 12px;
+  margin-top: 8px;
 }
 
-.discount {
-  color: #b12704;
+.product-card button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
-@media (max-width: 900px) {
+/* See more */
+.see-more {
+  display: inline-block;
+  margin-top: 20px;
+  color: #007185;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.see-more:hover {
+  text-decoration: underline;
+  color: #c45500;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
   .product-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 500px) {
+/* Mobile */
+@media (max-width: 600px) {
+  .deals-section,
+  .products-section {
+    padding: 15px;
+  }
+
   .product-grid {
     grid-template-columns: 1fr;
   }
