@@ -1,0 +1,202 @@
+
+<div class="contact-container">
+
+  <!-- Page Heading -->
+  <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>We are here to help. Get in touch with RetailZone!</p>
+  </div>
+
+  <div class="contact-content">
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+
+      <h2>Get In Touch</h2>
+
+      <p class="info-description">
+        Have a question, suggestion or need assistance?
+        Feel free to contact our support team.
+      </p>
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <h3>Our Address</h3>
+          <p>RetailZone, Vijayawada, Andhra Pradesh, India</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📧</div>
+        <div>
+          <h3>Email Us</h3>
+          <p>support@retailzone.com</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div>
+          <h3>Call Us</h3>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">🕒</div>
+        <div>
+          <h3>Working Hours</h3>
+          <p>Monday - Saturday: 9:00 AM - 6:00 PM</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-section">
+
+      <h2>Send Us a Message</h2>
+
+      <p class="form-description">
+        Fill in the details below and our team will get back to you.
+      </p>
+
+      <!-- Success Message -->
+      <div class="success-message" *ngIf="submitted">
+        <strong>✓ Message submitted successfully!</strong>
+        <p>Thank you for contacting RetailZone.</p>
+      </div>
+
+      <form #contactForm="ngForm"
+            (ngSubmit)="onSubmit(contactForm)">
+
+        <!-- Name -->
+        <div class="form-group">
+          <label for="name">Full Name</label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            [(ngModel)]="contactDetails.name"
+            #name="ngModel"
+            placeholder="Enter your full name"
+            required
+            minlength="3">
+
+          <small class="error"
+            *ngIf="name.invalid && name.touched">
+            <span *ngIf="name.errors?.['required']">
+              Name is required.
+            </span>
+            <span *ngIf="name.errors?.['minlength']">
+              Name must contain at least 3 characters.
+            </span>
+          </small>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            [(ngModel)]="contactDetails.email"
+            #email="ngModel"
+            placeholder="Enter your email address"
+            required
+            email>
+
+          <small class="error"
+            *ngIf="email.invalid && email.touched">
+            Please enter a valid email address.
+          </small>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            [(ngModel)]="contactDetails.phone"
+            #phone="ngModel"
+            placeholder="Enter 10-digit phone number"
+            required
+            pattern="[0-9]{10}"
+            maxlength="10">
+
+          <small class="error"
+            *ngIf="phone.invalid && phone.touched">
+            Please enter a valid 10-digit phone number.
+          </small>
+        </div>
+
+        <!-- Subject -->
+        <div class="form-group">
+          <label for="subject">Subject</label>
+
+          <select
+            id="subject"
+            name="subject"
+            [(ngModel)]="contactDetails.subject"
+            #subject="ngModel"
+            required>
+
+            <option value="" disabled>Select a subject</option>
+            <option value="Order Related">Order Related</option>
+            <option value="Product Inquiry">Product Inquiry</option>
+            <option value="Payment Issue">Payment Issue</option>
+            <option value="Return and Refund">Return and Refund</option>
+            <option value="Other">Other</option>
+
+          </select>
+
+          <small class="error"
+            *ngIf="subject.invalid && subject.touched">
+            Please select a subject.
+          </small>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+          <label for="message">Your Message</label>
+
+          <textarea
+            id="message"
+            name="message"
+            [(ngModel)]="contactDetails.message"
+            #message="ngModel"
+            placeholder="Write your message here..."
+            rows="5"
+            required
+            minlength="10">
+          </textarea>
+
+          <small class="error"
+            *ngIf="message.invalid && message.touched">
+            Message must contain at least 10 characters.
+          </small>
+        </div>
+
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          class="submit-btn"
+          [disabled]="contactForm.invalid">
+
+          Submit Message →
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>

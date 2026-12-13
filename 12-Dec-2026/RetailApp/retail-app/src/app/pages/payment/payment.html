@@ -1,0 +1,176 @@
+
+<div class="payment-container">
+
+  <!-- Order Success -->
+  <div class="success-container" *ngIf="orderPlaced">
+
+    <div class="success-icon">✓</div>
+
+    <h1>Order placed successfully!</h1>
+
+    <p>Thank you for shopping with RetailZone.</p>
+
+    <h3>Order Number: {{ orderNumber }}</h3>
+
+    <h2>
+        Order Total:
+        {{ orderTotal | currency:'INR':'symbol':'1.0-0' }}
+    </h2>
+
+    <h3>Ordered Products</h3>
+
+    <div class="ordered-item" *ngFor="let item of orderItems">
+
+      <img [src]="item.product.image" [alt]="item.product.name">
+
+      <div>
+        <h4>{{ item.product.name }}</h4>
+        <p>Quantity: {{ item.quantity }}</p>
+        <p>
+          {{ item.product.price * item.quantity
+             | currency:'INR':'symbol':'1.0-0' }}
+        </p>
+      </div>
+
+    </div>
+
+    <button routerLink="/products" class="continue-btn">
+      Continue Shopping
+    </button>
+
+  </div>
+
+  <!-- Payment Page -->
+  <div *ngIf="!orderPlaced && cartItems.length > 0">
+
+    <h1>Checkout</h1>
+
+    <div class="payment-layout">
+
+      <!-- Payment Methods -->
+      <div class="payment-left">
+
+        <h2>Select Payment Method</h2>
+
+        <div class="payment-option">
+
+          <label>
+            <input
+              type="radio"
+              name="payment"
+              [checked]="paymentMethod === 'UPI'"
+              (change)="paymentMethod = 'UPI'">
+
+            UPI
+          </label>
+
+          <p>Mock UPI payment</p>
+
+        </div>
+
+        <div class="payment-option">
+
+          <label>
+            <input
+              type="radio"
+              name="payment"
+              [checked]="paymentMethod === 'Card'"
+              (change)="paymentMethod = 'Card'">
+
+            Credit / Debit Card
+          </label>
+
+          <p>Mock card payment</p>
+
+        </div>
+
+        <div class="payment-option">
+
+          <label>
+            <input
+              type="radio"
+              name="payment"
+              [checked]="paymentMethod === 'COD'"
+              (change)="paymentMethod = 'COD'">
+
+            Cash on Delivery
+          </label>
+
+          <p>Pay when your order is delivered.</p>
+
+        </div>
+
+      </div>
+
+      <!-- Order Summary -->
+      <div class="payment-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-products">
+
+          <div class="summary-item" *ngFor="let item of cartItems">
+
+            <span>
+              {{ item.product.name }} × {{ item.quantity }}
+            </span>
+
+            <strong>
+              {{ item.product.price * item.quantity
+                 | currency:'INR':'symbol':'1.0-0' }}
+            </strong>
+
+          </div>
+
+        </div>
+
+        <hr>
+
+        <div class="summary-row">
+          <span>Items Total</span>
+          <span>
+            {{ getSubtotal()
+               | currency:'INR':'symbol':'1.0-0' }}
+          </span>
+        </div>
+
+        <div class="summary-row">
+          <span>Delivery</span>
+          <strong class="free">FREE</strong>
+        </div>
+
+        <hr>
+
+        <div class="total-row">
+          <strong>Order Total</strong>
+
+          <strong>
+            {{ getSubtotal()
+               | currency:'INR':'symbol':'1.0-0' }}
+          </strong>
+        </div>
+
+        <p class="selected-method">
+          Payment Method: {{ paymentMethod }}
+        </p>
+
+        <button
+          type="button"
+          class="place-order-btn"
+          (click)="placeOrder()">
+
+          Place Your Order
+
+        </button>
+
+        <p class="demo-note">
+          This is a mock payment. No real transaction will occur.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

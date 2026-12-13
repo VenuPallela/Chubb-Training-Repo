@@ -1,0 +1,172 @@
+
+.payment-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  color: #222;
+}
+
+.payment-container h1 {
+  margin-bottom: 25px;
+}
+
+.payment-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.payment-left,
+.payment-summary {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.payment-option {
+  padding: 20px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.payment-option label {
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.payment-option input {
+  margin-right: 10px;
+  accent-color: #f3a847;
+}
+
+.payment-option p {
+  margin: 8px 28px 0;
+  color: #666;
+}
+
+.payment-summary h2 {
+  margin-top: 0;
+}
+
+.summary-products {
+  margin: 20px 0;
+}
+
+.summary-item,
+.summary-row,
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.summary-item {
+  font-size: 14px;
+}
+
+.free {
+  color: green;
+}
+
+.total-row {
+  font-size: 18px;
+  color: #b12704;
+}
+
+.selected-method {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.place-order-btn,
+.continue-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd814;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.place-order-btn:hover,
+.continue-btn:hover {
+  background: #f7ca00;
+}
+
+.demo-note {
+  font-size: 12px;
+  color: #777;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Success Page */
+
+.success-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e5f7e9;
+  color: #16833b;
+  font-size: 42px;
+  line-height: 65px;
+}
+
+.success-container h1 {
+  color: #16833b;
+}
+
+.success-container h2 {
+  color: #b12704;
+}
+
+.ordered-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  margin-top: 12px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+.ordered-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.ordered-item h4 {
+  margin: 0 0 8px;
+}
+
+.ordered-item p {
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  .payment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-container {
+    padding: 12px;
+  }
+}

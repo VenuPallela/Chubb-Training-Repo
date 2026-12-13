@@ -1,0 +1,55 @@
+<div class="carousel-container">
+
+  <button class="arrow left" (click)="scroll(-1)">
+    &#10094;
+  </button>
+
+  <div class="carousel" #carousel>
+
+    @for (product of products; track product.id) {
+
+      <div class="product-card">
+
+        <span class="badge">{{ product.badge }}</span>
+
+        <div class="image-container">
+          <img [src]="product.image" [alt]="product.name">
+        </div>
+
+        <h3>{{ product.name }}</h3>
+
+        <p class="brand">{{ product.brand }}</p>
+
+        <p class="rating">
+          ⭐ {{ product.rating }} ({{ product.reviews }} reviews)
+        </p>
+
+        <div class="price">
+          <strong>₹{{ product.price }}</strong>
+          <del>₹{{ product.originalPrice }}</del>
+        </div>
+
+        <p class="discount">{{ product.discount }}% off</p>
+
+        <p>{{ product.delivery }}</p>
+
+        <button
+          type="button"
+          (click)="addToCart(product)"
+          [disabled]="!product.inStock">
+
+          {{ product.inStock ? 'Add to Cart' : 'Out of Stock' }}
+
+        </button>
+
+      </div>
+
+    }
+
+  </div>
+
+  <button class="arrow right" (click)="scroll(1)">
+    &#10095;
+  </button>
+
+</div>

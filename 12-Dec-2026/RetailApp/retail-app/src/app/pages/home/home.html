@@ -1,0 +1,51 @@
+
+<section class="deals-section">
+
+  <h2>Today's Deals</h2>
+
+  <app-product-carousel
+    [products]="deals">
+  </app-product-carousel>
+
+</section>
+
+<section class="products-section">
+
+  <h2>Explore Our Products</h2>
+
+  <div class="product-grid">
+
+    @for (product of products; track product.id) {
+
+      <div class="product-card">
+
+        <img [src]="product.image" [alt]="product.name">
+
+        <h3>{{ product.name }}</h3>
+
+        <p>{{ product.brand }}</p>
+
+        <p>⭐ {{ product.rating }} ({{ product.reviews }} reviews)</p>
+
+        <h3>₹{{ product.price }}</h3>
+
+        <p class="discount">{{ product.discount }}% off</p>
+
+        <p>{{ product.delivery }}</p>
+
+        <button
+  type="button"
+  (click)="addToCart(product)"
+  [disabled]="!product.inStock">
+
+  {{ product.inStock ? 'Add to Cart' : 'Out of Stock' }}
+
+</button>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>

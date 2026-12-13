@@ -1,0 +1,205 @@
+
+<div class="cart-container">
+
+  <div class="cart-main">
+
+    <!-- Shopping Cart Section -->
+    <div class="cart-left">
+
+      <div class="cart-header">
+        <h1>Shopping Cart</h1>
+        <a routerLink="/products">Continue Shopping</a>
+      </div>
+
+      <ng-container *ngIf="cartItems$ | async as cartItems">
+
+        <!-- Empty Cart -->
+        <div class="empty-cart" *ngIf="cartItems.length === 0">
+
+          <div class="empty-icon">🛒</div>
+
+          <h2>Your RetailZone Cart is empty</h2>
+
+          <p>
+            Your shopping cart is waiting for some great products.
+          </p>
+
+          <a routerLink="/products" class="shop-btn">
+            Continue Shopping
+          </a>
+
+        </div>
+
+        <!-- Cart Items -->
+        <div class="cart-products" *ngIf="cartItems.length > 0">
+
+          <div class="price-heading">
+            Price
+          </div>
+
+          <div class="cart-item" *ngFor="let item of cartItems">
+
+            <!-- Product Image -->
+            <div class="product-image">
+              <img
+                [src]="item.product.image"
+                [alt]="item.product.name">
+            </div>
+
+            <!-- Product Information -->
+            <div class="product-details">
+
+              <h3>{{ item.product.name }}</h3>
+
+              <p class="brand">
+                Brand: {{ item.product.brand }}
+              </p>
+
+              <p class="rating">
+                ⭐ {{ item.product.rating }}
+                ({{ item.product.reviews }} reviews)
+              </p>
+
+              <p class="stock" *ngIf="item.product.inStock">
+                ✓ In Stock
+              </p>
+
+              <p class="out-stock" *ngIf="!item.product.inStock">
+                Currently unavailable
+              </p>
+
+              <p class="delivery">
+                {{ item.product.delivery }}
+              </p>
+
+              <!-- Quantity and Delete -->
+              <div class="item-actions">
+
+                <div class="quantity-control">
+
+                  <button
+                    type="button"
+                    (click)="decreaseQuantity(item)"
+                    [disabled]="item.quantity <= 1">
+                    −
+                  </button>
+
+                  <span>{{ item.quantity }}</span>
+
+                  <button
+                    type="button"
+                    (click)="increaseQuantity(item)">
+                    +
+                  </button>
+
+                </div>
+
+                <span class="separator">|</span>
+
+                <button
+                  type="button"
+                  class="remove-btn"
+                  (click)="removeItem(item.product.id)">
+                  Delete
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- Product Price -->
+            <div class="product-price">
+
+              <h2>
+                {{ item.product.price * item.quantity
+                    | currency:'INR':'symbol':'1.0-0' }}
+              </h2>
+
+              <p>
+                M.R.P.:
+                <span class="old-price">
+                  {{ item.product.originalPrice * item.quantity
+                      | currency:'INR':'symbol':'1.0-0' }}
+                </span>
+              </p>
+
+              <p class="discount">
+                {{ item.product.discount }}% off
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- Cart Subtotal -->
+          <div class="cart-subtotal">
+
+            Subtotal ({{ getTotalItems(cartItems) }} items):
+
+            <strong>
+              {{ getSubtotal(cartItems)
+                  | currency:'INR':'symbol':'1.0-0' }}
+            </strong>
+
+          </div>
+
+        </div>
+
+      </ng-container>
+
+    </div>
+
+    <!-- Order Summary -->
+    <ng-container *ngIf="cartItems$ | async as cartItems">
+
+      <div class="order-summary" *ngIf="cartItems.length > 0">
+
+        <h2>
+          Subtotal ({{ getTotalItems(cartItems) }} items)
+        </h2>
+
+        <div class="summary-row">
+          <span>Items Total</span>
+
+          <span>
+            {{ getSubtotal(cartItems)
+                | currency:'INR':'symbol':'1.0-0' }}
+          </span>
+        </div>
+
+        <div class="summary-row">
+          <span>Delivery</span>
+          <span class="free-delivery">FREE</span>
+        </div>
+
+        <hr>
+
+        <div class="total-row">
+          <strong>Order Total</strong>
+
+          <strong>
+            {{ getSubtotal(cartItems)
+                | currency:'INR':'symbol':'1.0-0' }}
+          </strong>
+        </div>
+
+        <button
+            type="button"
+            class="checkout-btn"
+            routerLink="/payment">
+
+            Proceed to Buy ({{ getTotalItems(cartItems) }} items)
+
+        </button>
+
+        <p class="secure-text">
+          🔒 Secure Shopping with RetailZone
+        </p>
+
+      </div>
+
+    </ng-container>
+
+  </div>
+
+</div>

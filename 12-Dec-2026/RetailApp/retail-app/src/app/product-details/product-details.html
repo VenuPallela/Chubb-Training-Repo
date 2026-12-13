@@ -1,0 +1,30 @@
+
+<div class="product-details" *ngIf="product">
+
+  <img [src]="product.image" [alt]="product.name">
+
+  <h2>{{ product.name }}</h2>
+
+  <p>{{ product.brand }}</p>
+
+  <h3>₹{{ product.price }}</h3>
+
+  <p>{{ product.description }}</p>
+
+  <p *ngIf="product.inStock; else outOfStock">
+    In Stock
+  </p>
+
+  <ng-template #outOfStock>
+    <p>Currently unavailable</p>
+  </ng-template>
+
+  <button
+  (click)="addToCart()"
+  [disabled]="!product || !product.inStock">
+  Add to Cart
+</button>
+
+  <a routerLink="/cart">Go to Cart</a>
+
+</div>

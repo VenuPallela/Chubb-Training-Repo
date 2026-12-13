@@ -1,0 +1,122 @@
+/* Main Amazon-style header */
+.main-header {
+  background-color: #131921;
+  color: #291a8c;
+  padding: 12px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  min-height: 65px;
+}
+
+/* Logo */
+.logo {
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 5px;
+}
+
+.logo h2 {
+  margin: 0;
+  color: #ab2525;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #febd69;
+}
+
+/* Search section */
+.search-container {
+  display: flex;
+  flex: 1;
+  max-width: 650px;
+  height: 42px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.search-container:focus-within {
+  outline: 3px solid #ff9900;
+}
+
+.search-container select {
+  width: 110px;
+  padding: 8px;
+  border: none;
+  background-color: #ffffff;
+  color: #333333;
+  cursor: pointer;
+  outline: none;
+}
+
+.search-container input {
+  flex: 1;
+  min-width: 80px;
+  padding: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #111111;
+}
+
+.search-container button {
+  width: 50px;
+  border: none;
+  background-color: #febd69;
+  color: #111111;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background-color: #f3a847;
+}
+
+/* Navigation links */
+.header-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.header-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 5px;
+  border: 1px solid transparent;
+}
+
+.header-links a:hover {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+  .main-header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .search-container {
+    max-width: none;
+    width: 100%;
+  }
+
+  .header-links {
+    justify-content: center;
+    gap: 12px;
+  }
+}

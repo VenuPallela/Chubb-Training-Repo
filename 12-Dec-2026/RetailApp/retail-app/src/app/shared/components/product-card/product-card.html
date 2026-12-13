@@ -1,0 +1,40 @@
+<div class="product-card">
+
+  <div class="product-image">
+    <img [src]="product.image" [alt]="product.name">
+  </div>
+
+  <div class="product-details">
+
+    <h3>{{ product.name }}</h3>
+
+    <p class="brand">{{ product.brand }}</p>
+
+    <div class="rating">
+      ⭐ {{ product.rating }}
+      <span>({{ product.reviews }} reviews)</span>
+    </div>
+
+    <div class="price">
+      <span class="current-price">
+        ₹{{ product.price }}
+      </span>
+
+      <span class="original-price">
+        ₹{{ product.originalPrice }}
+      </span>
+
+      <span class="discount">
+        {{ product.discount }}% off
+      </span>
+    </div>
+
+    <p class="delivery">{{ product.delivery }}</p>
+
+    <button [disabled]="!product.inStock">
+      {{ product.inStock ? 'Add to Cart' : 'Out of Stock' }}
+    </button>
+
+  </div>
+
+</div>

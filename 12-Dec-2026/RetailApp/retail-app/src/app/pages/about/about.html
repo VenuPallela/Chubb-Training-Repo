@@ -1,0 +1,110 @@
+
+<!-- Hero Section -->
+<section class="about-hero">
+  <div class="hero-content">
+    <span class="hero-tag">WELCOME TO RETAILZONE</span>
+
+    <h1>Everything You Need,<br>
+      <span>All in One Place.</span>
+    </h1>
+
+    <p>
+      Discover a smarter and simpler way to shop.
+      From everyday essentials to your favorite gadgets,
+      RetailZone brings everything closer to you.
+    </p>
+
+    <a routerLink="/products" class="shop-btn">
+      Explore Products →
+    </a>
+  </div>
+
+  <div class="hero-image">
+    <div class="shopping-circle">
+      <span>🛍️</span>
+    </div>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="about-intro">
+  <div class="intro-label">WHO WE ARE</div>
+
+  <h2>About <span>RetailZone</span></h2>
+
+  <p>
+    RetailZone is an online shopping destination designed
+    to make your shopping experience simple, convenient
+    and enjoyable.
+
+    We bring together a wide range of products in one place,
+    helping customers discover what they need with ease.
+    Our goal is to make online shopping accessible,
+    reliable and enjoyable for everyone.
+  </p>
+</section>
+
+<!-- Mission and Vision -->
+<section class="mission-section">
+  <div class="mission-card">
+    <div class="mission-icon">🎯</div>
+    <h2>Our Mission</h2>
+    <p>
+      To provide customers with a convenient shopping
+      experience through quality products, competitive
+      prices and reliable service.
+    </p>
+  </div>
+
+  <div class="mission-card vision-card">
+    <div class="mission-icon">🌟</div>
+    <h2>Our Vision</h2>
+    <p>
+      To become a trusted online shopping destination
+      where customers can discover everything they need
+      in one place.
+    </p>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="features-section">
+  <div class="section-heading">
+    <span>THE RETAILZONE EXPERIENCE</span>
+    <h2>Why Shop With Us?</h2>
+    <p>We focus on making every shopping experience better.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card" *ngFor="let feature of features">
+      <div class="feature-icon">{{ feature.icon }}</div>
+      <h3>{{ feature.title }}</h3>
+      <p>{{ feature.description }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- Statistics -->
+<section class="stats-section">
+  <div class="stats-heading">
+    <h2>RetailZone at a Glance</h2>
+    <p>Our commitment to a better shopping experience.</p>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-item" *ngFor="let stat of stats">
+      <h2>{{ stat.number }}</h2>
+      <p>{{ stat.label }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- Bottom CTA -->
+<section class="about-cta">
+  <h2>Ready to Start Shopping?</h2>
+  <p>Explore our collection and find something you love.</p>
+
+  <a routerLink="/products" class="cta-btn">
+    Shop Now →
+  </a>
+</section>
