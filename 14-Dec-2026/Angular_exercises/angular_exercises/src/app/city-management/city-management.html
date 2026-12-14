@@ -1,0 +1,71 @@
+<h2>City Management</h2>
+
+<!-- Display all cities using @for . -->
+ 
+<h5>Displaying all cities</h5>
+@for (city of cities; track city){
+    <p>{{city}}</p>
+}
+
+<hr>
+
+<!-- Display serial numbers using $index . -->
+<h5>Displaying serial numbers</h5>
+@for (city of cities; track city){
+    <p>{{$index+1}}.{{city}}</p>
+}
+
+<hr>
+
+<!-- Provide a Delete button against each city. -->
+
+<h5>Delete button against each city.</h5>
+@for (city of cities; track city){
+    <li>{{$index+1}}.{{city}}
+        <button (click)="deleteCity($index)">Delete</button>
+    </li>
+}
+
+
+<hr>
+
+
+<h5>Clear All button</h5>
+<button (click)="clearAll()">Clear All</button>
+
+<hr>
+
+
+<h5>"No cities available" when the array becomes empty.</h5>
+<ul>
+    @for (city of cities; track $index){
+        <li>
+            {{$index+1}}.{{city}}
+
+            <button (click)="deleteCity($index)">Delete</button>
+        </li>
+    }
+    @empty{
+        <p>No cities available</p>
+    }
+</ul>
+
+<hr>
+
+
+<h5>Toggling Cities</h5>
+<button (click)="toggleCities()">
+  {{showCities ? 'Hide Cities' : 'Show Cities'}}
+</button>
+
+@if (showCities) {
+  <ul>
+    @for (city of cities; track $index) {
+      <li>
+        {{ $index + 1 }}. {{ city }}
+
+      </li>
+    }
+  </ul>
+
+}
