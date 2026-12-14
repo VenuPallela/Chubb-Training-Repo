@@ -1,0 +1,44 @@
+.header {
+    color: white;
+    background-color: #1b3c66;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.full-input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1b3c66;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.success-message {
+    color: green;
+    background-color: #e8f5e9;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}

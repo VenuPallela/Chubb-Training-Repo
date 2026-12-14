@@ -1,0 +1,115 @@
+<h2 class="header">Employee Work Experience</h2>
+<form [formGroup]="ExperienceForm"
+      (ngSubmit)="submitForm()">
+
+    <label style="display: block; margin-bottom: 8px;">
+        Employee Name
+    </label>
+
+    <input
+        type="text"
+        formControlName="EmployeeName"
+        style="margin-bottom: 20px; padding: 8px; width: 100%;">
+        <br>
+
+
+    
+   <label style="display: block; margin-bottom: 8px;">
+        Email:
+    </label>
+
+    <input
+        type="email"
+        formControlName="Email"
+        style="margin-bottom: 20px; padding: 8px; width: 100%;">
+
+    <div formArrayName="Experiences">
+
+        @for (experience of Experience.controls; track $index) {
+
+            <fieldset [formGroupName]="$index">
+
+                <div class="experience-header">
+                <h4>Experience {{ $index + 1 }}</h4>
+
+                <button type="button"
+                        class="remove-btn"
+                        (click)="removeExperience($index)">
+                    Remove
+                </button>
+            </div>
+
+            <label>Company Name</label>
+            <br>
+            <input type="text" class="full-input" formControlName="Companyname">
+
+            <br><br>
+
+            <label>Designation</label>
+            <br>
+            <input type="text" class="full-input" formControlName="Designation">
+
+                <br><br>
+
+                <div class="experience-details">
+
+    <div class="form-group">
+            <label>Years of Experience</label>
+            <input type="number" formControlName="YearOfExperience">
+        </div>
+
+        <div class="form-group">
+            <label>Previous Salary</label>
+            <input type="number" formControlName="PreviousSalary">
+        </div>
+
+    </div>
+            </fieldset>
+
+            <br>
+
+        } @empty {
+
+            <p>No Experience added.</p>
+
+        }
+
+    </div>
+
+    <button type="button" class="add-btn" (click)="addExperience()">
+        + Add Experience
+    </button>
+
+    <div class="company-count">
+        <span>Total Companies:</span>
+        <span>{{ totalCompanies }}</span>
+    </div>
+
+
+    <div class="experience-count">
+        <span>Total Experience:</span>
+        <span>{{ totalExperience }} Years</span>
+    </div>
+
+    <button
+        style="background-color: #1b3c66; color: white; width: 100%; padding: 12px; border: none; border-radius: 5px;"
+        type="submit"
+        [disabled]="ExperienceForm.invalid || Experience.length === 0">
+
+        Submit
+
+    </button>
+
+    @if (successMessage) {
+        <p class="success-message">
+            Employee experience submitted successfully!
+        </p>
+    }
+
+</form>
+
+<hr>
+
+<h3>Live Form Data</h3>
+
+<pre>{{ ExperienceForm.value | json }}</pre>
