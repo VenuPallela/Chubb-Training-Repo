@@ -1,0 +1,88 @@
+
+<div class="cricket-container">
+
+  <div class="score-box">
+
+    <h2>🏏 Live Cricket Score</h2>
+
+    <div class="score-section">
+
+      <p>Total Runs</p>
+
+      <h1>{{ runsCount.value }}</h1>
+
+      <div class="score-buttons">
+
+
+        <button class="run-btn" (click)="addOne()">+1</button>
+
+        <button class="run-btn" (click)="addFour()">+4</button>
+
+        <button class="run-btn" (click)="addSix()">+6</button>
+
+      </div>
+
+    </div>
+
+    <button class="reset-btn" (click)="resetDemo()">
+      Reset Score
+    </button>
+
+  </div>
+
+  <div class="subscribers-container">
+
+    <div class="subscriber-card">
+
+      <h3>Subscriber 1</h3>
+
+      <p>
+        {{ subscriber1Status ? 'Subscribed' : 'Not subscribed' }}
+      </p>
+
+      <h2>
+        {{ subscriber1Value === null ? '—' : subscriber1Value }}
+      </h2>
+
+      <button (click)="subscribe1()">
+        {{ subscriber1Status ? 'Unsubscribe' : 'Subscribe' }}
+      </button>
+
+    </div>
+
+    <div class="subscriber-card">
+
+      <h3>Subscriber 2</h3>
+
+      <p>
+        {{ subscriber2Status ? 'Subscribed' : 'Not subscribed' }}
+      </p>
+
+      <h2>
+        {{ subscriber2Value === null ? '—' : subscriber2Value }}
+      </h2>
+
+      <button (click)="subscribe2()">
+        {{ subscriber2Status ? 'Unsubscribe' : 'Subscribe' }}
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="console-output">
+
+    <p>Console Output</p>
+
+    @if (messages.length === 0) {
+      <p>No subscriber output yet.</p>
+    }
+    @else {
+      @for (message of messages; track $index) {
+        <p>{{ message }}</p>
+      }
+    }
+
+  </div>
+
+</div>
