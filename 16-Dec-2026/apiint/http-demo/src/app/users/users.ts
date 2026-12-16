@@ -95,10 +95,7 @@ export class Users {
         this.message.set('User found: ' + data.name);
       },
 
-      error: err => {
-        console.log(err);
-        this.message.set('User could not be retrieved');
-      }
+      
 
     });
 
