@@ -1,0 +1,223 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.about-container {
+  font-family: Arial, sans-serif;
+  color: #243247;
+  background: #f5f8fc;
+}
+
+/* Hero */
+.about-hero {
+  background: linear-gradient(135deg, #102d50, #087f8c);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.about-hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 18px;
+}
+
+/* Company Introduction */
+.company-intro {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  padding: 65px 8%;
+  background: white;
+}
+
+.intro-content {
+  flex: 1;
+}
+
+.intro-content h2 {
+  color: #102d50;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.intro-content p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #667085;
+}
+
+.intro-image {
+  flex: 1;
+}
+
+.intro-image img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Mission and Vision */
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 55px 8%;
+}
+
+.info-card {
+  background: white;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+  border-bottom: 4px solid #087f8c;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.info-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.info-card h2 {
+  color: #102d50;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  line-height: 1.7;
+  color: #667085;
+}
+
+/* Core Values */
+.values-section {
+  padding: 60px 8%;
+  text-align: center;
+  background: white;
+}
+
+.values-section h2,
+.choose-section h2,
+.contact-section h2 {
+  font-size: 30px;
+  color: #102d50;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  color: #667085;
+  margin-bottom: 35px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  padding: 25px 18px;
+  background: #eaf4fb;
+  border-radius: 10px;
+}
+
+.value-card h3 {
+  color: #087f8c;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  line-height: 1.6;
+  color: #667085;
+}
+
+/* Why Choose Us */
+.choose-section {
+  padding: 60px 8%;
+  text-align: center;
+  background: #eaf4fb;
+}
+
+.choose-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.choose-item {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.choose-item h3 {
+  color: #087f8c;
+  margin-bottom: 12px;
+}
+
+.choose-item p {
+  color: #667085;
+}
+
+/* Contact */
+.contact-section {
+  padding: 55px 20px;
+  text-align: center;
+  background: white;
+}
+
+.contact-section > p {
+  color: #667085;
+  margin-bottom: 25px;
+}
+
+.contact-details {
+  line-height: 2.2;
+  color: #344054;
+}
+
+/* Footer */
+.about-footer {
+  background: #102d50;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  line-height: 2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .company-intro {
+    flex-direction: column;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .choose-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}

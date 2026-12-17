@@ -1,0 +1,102 @@
+
+<div class="details-container">
+
+  <!-- Header -->
+  <section class="details-header">
+    <h1>Insurance Policy Details</h1>
+    <p>Understand your coverage before making a decision.</p>
+  </section>
+
+  <!-- Policy Information -->
+  <section class="policy-details-card">
+
+    <div class="policy-title">
+      <div>
+        <span class="policy-category">{{ policy.category }}</span>
+        <h2>{{ policy.name }}</h2>
+        <p>{{ policy.description }}</p>
+      </div>
+
+      <div class="policy-icon">
+        {{ policy.icon }}
+      </div>
+    </div>
+
+    <!-- Basic Information -->
+    <div class="basic-info">
+      <div class="info-box">
+        <h3>Coverage Amount</h3>
+        <p>{{ policy.coverage }}</p>
+      </div>
+
+      <div class="info-box">
+        <h3>Annual Premium</h3>
+        <p>{{ policy.premium }}</p>
+      </div>
+
+      <div class="info-box">
+        <h3>Policy Duration</h3>
+        <p>{{ policy.duration }}</p>
+      </div>
+    </div>
+
+    <!-- Benefits -->
+    <div class="details-section">
+      <h2>Key Benefits</h2>
+
+      <ul>
+        @for (benefit of policy.benefits; track benefit) {
+          <li>✓ {{ benefit }}</li>
+        }
+      </ul>
+    </div>
+
+    <!-- Eligibility -->
+    <div class="details-section">
+      <h2>Eligibility Criteria</h2>
+
+      <ul>
+        @for (item of policy.eligibility; track item) {
+          <li>• {{ item }}</li>
+        }
+      </ul>
+    </div>
+
+    <!-- Required Documents -->
+    <div class="details-section">
+      <h2>Required Documents</h2>
+
+      <ul>
+        @for (document of policy.documents; track document) {
+          <li>📄 {{ document }}</li>
+        }
+      </ul>
+    </div>
+
+    <!-- Terms and Conditions -->
+    <div class="terms-section">
+      <h2>Terms and Conditions</h2>
+      <p>{{ policy.terms }}</p>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button class="back-btn" routerLink="/policies">
+        Back to Policies
+      </button>
+
+      <button class="apply-btn">
+        Apply for Policy
+      </button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h3>SecureLife Insurance</h3>
+    <p>Your Safety, Our Responsibility.</p>
+    <p>© 2026 SecureLife Insurance. All Rights Reserved.</p>
+  </footer>
+
+</div>
