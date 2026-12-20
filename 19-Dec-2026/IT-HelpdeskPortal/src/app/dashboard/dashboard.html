@@ -1,0 +1,13 @@
+<h2>Dashboard</h2>
+
+<nav>
+  <a routerLink="ticket">Tickets</a>
+  &nbsp; | &nbsp;
+  @if (auth.role() === 'admin') {
+    <a routerLink="summary">Summary</a>
+  }
+</nav>
+
+<hr>
+
+<router-outlet></router-outlet>

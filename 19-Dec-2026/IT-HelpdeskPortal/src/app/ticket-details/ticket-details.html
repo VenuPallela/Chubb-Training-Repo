@@ -1,0 +1,23 @@
+<h2>Ticket Details</h2>
+
+@if (ticket) {
+
+  <p><b>Ticket ID:</b> {{ ticket.id }}</p>
+
+  <p><b>Issue:</b> {{ ticket.issue }}</p>
+
+  <p><b>Department:</b> {{ ticket.department }}</p>
+
+  <p><b>Priority:</b> {{ ticket.priority }}</p>
+
+  <p><b>Status:</b> {{ ticket.status }}</p>
+
+@if (auth.role() === 'admin' && ticket.status === 'Open') {
+  <button (click)="resolveTicket()">Resolve</button>
+}
+
+} @else {
+
+  <h3>Ticket Not Found!</h3>
+
+}
