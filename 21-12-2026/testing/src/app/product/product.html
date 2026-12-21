@@ -1,0 +1,10 @@
+<h2>Product Discount Calculator</h2>
+
+<p>Product Price: ₹{{price}}</p>
+
+<button (click)="calculateFinalPrice()">Calculate Discount</button>
+
+@if (discountPercentage>0 || finalPrice>0){
+    <h3>Discount: {{discountPercentage}}%</h3>
+    <h3>Final Price: ₹{{finalPrice}}</h3>
+}
