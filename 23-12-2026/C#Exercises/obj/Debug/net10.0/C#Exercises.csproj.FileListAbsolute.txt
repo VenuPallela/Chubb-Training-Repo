@@ -1,0 +1,16 @@
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.exe
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.deps.json
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.runtimeconfig.json
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.runtimeconfig.dev.json
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.dll
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\bin\Debug\net10.0\C#Exercises.pdb
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.AssemblyInfoInputs.cache
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.AssemblyInfo.cs
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.csproj.CoreCompileInputs.cache
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.dll
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\refint\C#Exercises.dll
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.pdb
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exercises.genruntimeconfig.cache
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\ref\C#Exercises.dll
+C:\Users\Venu\source\repos\C#Exercises\C#Exercises\obj\Debug\net10.0\C#Exerci.392CF117.Up2Date
