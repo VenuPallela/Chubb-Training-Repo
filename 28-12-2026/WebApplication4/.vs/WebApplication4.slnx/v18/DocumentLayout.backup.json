@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\migrations\\20261228115936_addcourserelationship.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\migrations\\20261228115936_addcourserelationship.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\migrations\\20261228095751_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\migrations\\20261228095751_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\migrations\\webapplication4contextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\migrations\\webapplication4contextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\migrations\\20261228115936_addcourserelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\migrations\\20261228115936_addcourserelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\data\\webapplication4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\data\\webapplication4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|c:\\users\\venu\\source\\repos\\webapplication4\\webapplication4\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319F9452-93E7-A649-C7D4-C1B94F96E233}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 684,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261228115936_AddCourseRelationship.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.Designer.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.Designer.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.Designer.cs",
+              "RelativeToolTip": "WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:55:24.669Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebApplication4ContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\WebApplication4ContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Migrations\\WebApplication4ContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\WebApplication4ContextModelSnapshot.cs",
+              "RelativeToolTip": "WebApplication4\\Migrations\\WebApplication4ContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:32:54.228Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20261228095751_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228095751_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Migrations\\20261228095751_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228095751_InitialCreate.cs",
+              "RelativeToolTip": "WebApplication4\\Migrations\\20261228095751_InitialCreate.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:30:55.976Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261228115936_AddCourseRelationship.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.cs",
+              "RelativeToolTip": "WebApplication4\\Migrations\\20261228115936_AddCourseRelationship.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:59:36.847Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApplication4Context.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Data\\WebApplication4Context.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Data\\WebApplication4Context.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Data\\WebApplication4Context.cs",
+              "RelativeToolTip": "WebApplication4\\Data\\WebApplication4Context.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:28:20.562Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Program.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Program.cs",
+              "RelativeToolTip": "WebApplication4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:35:22.366Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Models\\Order.cs",
+              "RelativeToolTip": "WebApplication4\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:22:42.773Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication4\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:22:31.199Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "WebApplication4\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:07:31.472Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Venu\\source\\repos\\WebApplication4\\WebApplication4\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "WebApplication4\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:30:41.136Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 357,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
